@@ -1,4 +1,4 @@
-const WORKER_BASE_URL = "https://qeet.tester1hike.workers.dev";
+const WORKER_BASE_URL = "https://qeet-api.tester1hike.workers.dev";
 
 const form = document.getElementById("shorten-form");
 const urlInput = document.getElementById("url-input");
